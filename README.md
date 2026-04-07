@@ -36,7 +36,7 @@ This project applies **Neural Networks** for detecting blindness from retinal fu
 ## Dataset
 
 The dataset is publicly available on Kaggle:  
-[APTOS 2019 Blindness Detection](https://www.kaggle.com)
+[APTOS 2019 Blindness Detection](https://www.kaggle.com/competitions/aptos2019-blindness-detection)
 
 ---
 
